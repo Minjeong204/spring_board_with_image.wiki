@@ -19,6 +19,7 @@
 <br>회원 관련 시퀀스 다이어그램
 
 ## 화면목록
+
 # 메인페이지
 ![image](https://user-images.githubusercontent.com/97210509/212590715-c7ec2409-ce65-40d9-9264-b478db8fa3e2.png)
 <br> 데스크탑 화면
