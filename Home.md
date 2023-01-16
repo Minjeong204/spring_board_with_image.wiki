@@ -40,7 +40,8 @@
 
 ## 게시판 작성 화면
 ![image](https://user-images.githubusercontent.com/97210509/212591307-668686f4-8544-45bd-96b2-db68412b4851.png)
-<br> 데스크탑 화면
+<br> 데스크탑 화면<br>
+
 ![image](https://user-images.githubusercontent.com/97210509/212591411-83a08ac8-4b89-436a-be5b-dcb30a631382.png)
 <br> 모바일 화면
 
