@@ -18,7 +18,30 @@
 
 
 ## 메인페이지
-![image](https://user-images.githubusercontent.com/97210509/212590654-bb873673-627a-4caf-8616-fe0395028674.png)
+![image](https://user-images.githubusercontent.com/97210509/212590715-c7ec2409-ce65-40d9-9264-b478db8fa3e2.png)
+<br> 데스크탑 화면
+
+![image](https://user-images.githubusercontent.com/97210509/212590880-8c2c1820-7199-45b1-8c51-270892f99ab8.png)
+
+<br> 모바일 화면
+
+## 로그인 화면
+![image](https://user-images.githubusercontent.com/97210509/212590954-cbb55462-d560-4c49-a6cf-718da385452c.png)
+
+## 게시판 화면
+![image](https://user-images.githubusercontent.com/97210509/212591053-ea572d2c-1ac0-4f89-b8a8-ec11e7f6b556.png)
+
+## 게시판 조회 화면
+![image](https://user-images.githubusercontent.com/97210509/212591120-85961d67-e5ac-41ad-ba8f-1000c7e4c73c.png)
+자신이 쓴 글이 아닐 때
+
+![image](https://user-images.githubusercontent.com/97210509/212591229-52db8373-74dd-4fb4-a298-31eaed8e05e6.png)
+<br> 자신이 쓴 글 일 때
+
+## 게시판 작성 화면
+![image](https://user-images.githubusercontent.com/97210509/212591307-668686f4-8544-45bd-96b2-db68412b4851.png)
+
+
 
 
 
