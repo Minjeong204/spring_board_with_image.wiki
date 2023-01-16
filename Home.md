@@ -17,6 +17,8 @@
 <br>회원 관련 시퀀스 다이어그램
 
 
+## 메인페이지
+![image](https://user-images.githubusercontent.com/97210509/212590654-bb873673-627a-4caf-8616-fe0395028674.png)
 
 
 
