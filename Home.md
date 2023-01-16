@@ -1,8 +1,8 @@
-### 간단한 블로그 웹페이지
+# 간단한 블로그 웹페이지
 
 ## 다이어그램
 
-# 클래스 다이어그램
+### 클래스 다이어그램
 
 ![image](https://user-images.githubusercontent.com/97210509/212589872-37d6a360-0631-4a75-aa47-847c849271d4.png)
 <br>게시판 관련 다이어그램
@@ -10,7 +10,7 @@
 ![image](https://user-images.githubusercontent.com/97210509/212589920-78c25f91-fee6-4439-ac64-11c25dd3df30.png)
 <br>회원 관련 다이어그램
 
-# 시퀀스 다이어그램
+### 시퀀스 다이어그램
 
 ![image](https://user-images.githubusercontent.com/97210509/212589967-b8196845-b825-462a-9f01-e8bfa25e1aa9.png)
 <br>게시판 관련 시퀀스 다이어그램
@@ -20,7 +20,7 @@
 
 ## 화면목록
 
-# 메인페이지
+### 메인페이지
 ![image](https://user-images.githubusercontent.com/97210509/212590715-c7ec2409-ce65-40d9-9264-b478db8fa3e2.png)
 <br> 데스크탑 화면
 
@@ -31,27 +31,27 @@
 ![image](https://user-images.githubusercontent.com/97210509/212591646-2ccd8fac-142b-45ae-8a87-8086a64c3f53.png)
 <br> 관리자가 아닐 시, 회원관리탭은 보이지않음
 
-# 로그인 화면
+### 로그인 화면
 ![image](https://user-images.githubusercontent.com/97210509/212590954-cbb55462-d560-4c49-a6cf-718da385452c.png)
 
-# 게시판 화면
+### 게시판 화면
 ![image](https://user-images.githubusercontent.com/97210509/212591053-ea572d2c-1ac0-4f89-b8a8-ec11e7f6b556.png)
 
-# 게시판 조회 화면
+### 게시판 조회 화면
 ![image](https://user-images.githubusercontent.com/97210509/212591120-85961d67-e5ac-41ad-ba8f-1000c7e4c73c.png)
 자신이 쓴 글이 아닐 때
 
 ![image](https://user-images.githubusercontent.com/97210509/212591229-52db8373-74dd-4fb4-a298-31eaed8e05e6.png)
 <br> 자신이 쓴 글 일 때
 
-# 게시판 작성 화면
+### 게시판 작성 화면
 ![image](https://user-images.githubusercontent.com/97210509/212591307-668686f4-8544-45bd-96b2-db68412b4851.png)
 <br> 데스크탑 화면<br>
 
 ![image](https://user-images.githubusercontent.com/97210509/212591411-83a08ac8-4b89-436a-be5b-dcb30a631382.png)
 <br> 모바일 화면
 
-# 관리자용 회원관리 화면
+### 관리자용 회원관리 화면
 
 ![image](https://user-images.githubusercontent.com/97210509/212591553-90eaf358-1d29-43b3-b3d7-3d3dad1cfbdc.png)
 
