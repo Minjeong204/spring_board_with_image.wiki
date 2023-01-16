@@ -14,7 +14,7 @@
 게시판 관련 시퀀스 다이어그램
 
 ![image](https://user-images.githubusercontent.com/97210509/212589993-8b7da8e6-5124-4405-9c08-82dc6cbaf155.png)
-회원 관련 시퀀스 다이어그램
+<br>회원 관련 시퀀스 다이어그램
 
 
 
