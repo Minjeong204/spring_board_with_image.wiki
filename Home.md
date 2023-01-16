@@ -3,7 +3,8 @@
 # 💡 `Spring` PROJECT <img src="https://img.shields.io/badge/Java-11-pink"> <img src="https://img.shields.io/badge/JSP-2.3-hotpink"> <img src="https://img.shields.io/badge/Servlet-4.0-skyblue"> <img src="https://img.shields.io/badge/Tomcat-9.0.70-yellow"> <img src="https://img.shields.io/badge/Oracle-11.2.0.2.0-red"> <img src="[https://img.shields.io/badge/spring-3.1.1-pink"> <img src = "https://img.shields.io/badge/jquery-skyblue"> <img src = "https://img.shields.io/badge/css-3-orange"> <img src = "https://img.shields.io/badge/html-5-blue"> <img src ="https://img.shields.io/badge/eclipse-blue"> 
 
 ## 요구사항 명세서
-![게시판 개인 포트폴리오_복사본-004](https://user-images.githubusercontent.com/97210509/212597135-508e7205-76d0-4759-bf85-9643c15bc358.png)
+![게시판 개인 포트폴리오_복사본-004 (1)](https://user-images.githubusercontent.com/97210509/212597278-40f9ccbd-6313-4913-ad61-21e4733fde09.png)
+
 
 ## 다이어그램
 
