@@ -25,6 +25,9 @@
 
 <br> 모바일 화면
 
+![image](https://user-images.githubusercontent.com/97210509/212591646-2ccd8fac-142b-45ae-8a87-8086a64c3f53.png)
+<br> 관리자가 아닐 시, 회원관리탭은 보이지않음
+
 ## 로그인 화면
 ![image](https://user-images.githubusercontent.com/97210509/212590954-cbb55462-d560-4c49-a6cf-718da385452c.png)
 
@@ -45,5 +48,8 @@
 ![image](https://user-images.githubusercontent.com/97210509/212591411-83a08ac8-4b89-436a-be5b-dcb30a631382.png)
 <br> 모바일 화면
 
+## 관리자용 회원관리 화면
+
+![image](https://user-images.githubusercontent.com/97210509/212591553-90eaf358-1d29-43b3-b3d7-3d3dad1cfbdc.png)
 
 
