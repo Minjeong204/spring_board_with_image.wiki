@@ -50,7 +50,8 @@
 ### 게시판 조회 화면
 ![image](https://user-images.githubusercontent.com/97210509/212591120-85961d67-e5ac-41ad-ba8f-1000c7e4c73c.png)
 
-<br> 데스크탑 화면
+<br> 데스크탑 화면 <br>
+
 ![image](https://user-images.githubusercontent.com/97210509/212603402-e923fe40-b9dc-4891-b8a4-d3fbcfa0c99d.png)
 
 <br> 모바일 화면
