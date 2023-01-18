@@ -64,7 +64,7 @@
 
 ![image](https://user-images.githubusercontent.com/97210509/212603645-b7f6a66c-c3b6-4998-b1ef-a56bdffb1467.png)
 
-<br> 모바일 
+<br> ** 모바일 **
 
 <br> 자신이 쓴 글 일 때
 
