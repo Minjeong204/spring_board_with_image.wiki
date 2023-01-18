@@ -32,7 +32,7 @@
 
 ![image](https://user-images.githubusercontent.com/97210509/212590880-8c2c1820-7199-45b1-8c51-270892f99ab8.png)
 
-<br> 모바일 화면
+<br> **모바일화면**
 
 ![image](https://user-images.githubusercontent.com/97210509/212591646-2ccd8fac-142b-45ae-8a87-8086a64c3f53.png)
 <br> 관리자가 아닐 시, 회원관리탭은 보이지않음
@@ -40,7 +40,7 @@
 ### 로그인 화면
 ![image](https://user-images.githubusercontent.com/97210509/212603226-8ba66084-1d95-4bd0-8639-12c70de96572.png)
 
-<br> 모바일 화면
+<br> **모바일화면**
 ![image](https://user-images.githubusercontent.com/97210509/212603280-3fff6dc2-0c14-4f92-8b8f-77842a10aeb4.png)
 
 
@@ -54,7 +54,7 @@
 
 ![image](https://user-images.githubusercontent.com/97210509/212603402-e923fe40-b9dc-4891-b8a4-d3fbcfa0c99d.png)
 
-<br> 모바일 화면
+<br> **모바일화면**
 
 <br>자신이 쓴 글이 아닐 때
 
@@ -64,7 +64,7 @@
 
 ![image](https://user-images.githubusercontent.com/97210509/212603645-b7f6a66c-c3b6-4998-b1ef-a56bdffb1467.png)
 
-<br> ** 모바일 **
+<br> **모바일화면**
 
 <br> 자신이 쓴 글 일 때
 
