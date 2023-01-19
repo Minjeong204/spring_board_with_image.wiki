@@ -3,7 +3,8 @@
 # 💡 `Spring` PROJECT <img src="https://img.shields.io/badge/Java-11-pink"> <img src="https://img.shields.io/badge/JSP-2.3-hotpink"> <img src="https://img.shields.io/badge/Servlet-4.0-skyblue"> <img src="https://img.shields.io/badge/Tomcat-9.0.70-yellow"> <img src="https://img.shields.io/badge/Oracle-11.2.0.2.0-red"> <img src="[https://img.shields.io/badge/spring-3.1.1-pink"> <img src = "https://img.shields.io/badge/jquery-skyblue"> <img src = "https://img.shields.io/badge/css-3-orange"> <img src = "https://img.shields.io/badge/html-5-blue"> <img src ="https://img.shields.io/badge/eclipse-blue"> 
 
 ## 요구사항 명세서
-![게시판 개인 포트폴리오_복사본-004 (1)](https://user-images.githubusercontent.com/97210509/212597278-40f9ccbd-6313-4913-ad61-21e4733fde09.png)
+![image](https://user-images.githubusercontent.com/97210509/213353400-5df2e6a0-7ccf-4ba8-b4c2-35842caf5a61.png)
+
 
 
 ## 다이어그램
@@ -45,10 +46,11 @@
 
 
 ### 게시판 화면
-![image](https://user-images.githubusercontent.com/97210509/212591053-ea572d2c-1ac0-4f89-b8a8-ec11e7f6b556.png)
+![image](https://user-images.githubusercontent.com/97210509/213353426-f841d1b1-ce65-4956-b972-3142d178ca40.png)
+
 
 ### 게시판 조회 화면
-![image](https://user-images.githubusercontent.com/97210509/212591120-85961d67-e5ac-41ad-ba8f-1000c7e4c73c.png)
+![image](https://user-images.githubusercontent.com/97210509/213353489-443f8e45-7bea-4086-a3f1-150190b84ac1.png)
 
 <br> 데스크탑 화면 <br>
 
